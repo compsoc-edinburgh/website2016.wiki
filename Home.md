@@ -1,4 +1,4 @@
-# Welcome to the SIGWEB 
+# Welcome to SIGWEB 
 
 ## Goals
 1. Build CompSoc a shiny, new website **following best practices** and informing members on web development.
