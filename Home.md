@@ -1,3 +1,6 @@
-#Welcome to the SIGWEB wiki!
+# Welcome to the SIGWEB wiki!
 
-Links to follow.
+
+Pages|
+------
+[[Initial notes from IRC|Thoughts-from-IRC]]|
