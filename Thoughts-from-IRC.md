@@ -10,6 +10,7 @@
   * Full on web framework?
     - Rails
     - Django
+    - Phoenix (Elixir)
     - One of the many, many JS frameworks
   * **Follow best language/framework practices**
 + Continuous Integration?
