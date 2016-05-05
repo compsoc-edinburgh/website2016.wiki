@@ -12,6 +12,7 @@
     - Django
     - Phoenix (Elixir)
     - One of the many, many JS frameworks
+  * Split stack?
   * **Follow best language/framework practices**
 + Continuous Integration?
 + Scrum board application
