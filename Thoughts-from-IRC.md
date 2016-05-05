@@ -17,3 +17,4 @@
 + Scrum board application
   * See [[scrum board page|scrum-boards]]
 + Make the url either http://comp-soc.com/comp-soc/comp-soc/index.html or http://comp-soc.website.comp-soc.com/comp-soc/v3/comp-soc-generated/2016/04/30/index.HTM
++ the IRC Page should really have a en embedded client
