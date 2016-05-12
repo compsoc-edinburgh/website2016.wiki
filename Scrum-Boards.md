@@ -4,7 +4,10 @@
 
 ### Pros
 
-* Good stuff
+* Integrates with GitHub Issues and PRs
+* Pretty straightforwards
+* Looks good
+* Free
 
 ### Cons
 
@@ -14,7 +17,11 @@
 
 ### Pros
 
-* Good stuff
+* Integrates with GitHub Issues
+* Looks very nice
+* Can host a wiki
+* Shows a timeline for activity
+* FOSS
 
 ### Cons
 
@@ -28,4 +35,4 @@
 
 ### Cons
 
-* Bad stuff
+* Doesn't directly take issues and PRs off GitHub
